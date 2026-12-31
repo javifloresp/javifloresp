@@ -1,12 +1,10 @@
-<img src="docs/media/portada.png" alt="Javier Flores. Boletos, apps y terminales. El faro de Mazatlán sobre su cerro, grabado en hueso sobre negro" width="100%">
+<img src="docs/media/portada.png" alt="Javier Flores. Boletos, apps y terminales. Un faro sobre un cerro, frente al mar, grabado en hueso sobre negro" width="100%">
 
-Lidero ingeniería en **Lizos Music** y construyo la plataforma de **[Seatix](https://seatix.com)**, venta de boletos para eventos en vivo en México. En mis ratos hago herramientas para la terminal y el escritorio.
-
-Mazatlán, México · 14+ años escribiendo software · [LinkedIn](https://www.linkedin.com/in/javifloresp/) · [X](https://x.com/javifloresp19)
+14+ años escribiendo software · [LinkedIn](https://www.linkedin.com/in/javifloresp/) · [X](https://x.com/javifloresp19)
 
 ## Seatix
 
-Hago y mantengo las apps nativas y el backend, desde que alguien compra su boleto hasta que entra al evento.
+Las apps nativas y el backend de **[Seatix](https://seatix.com)**, venta de boletos para eventos en vivo en México: desde que alguien compra su boleto hasta que entra al evento.
 
 | | Qué hace | iOS | Android |
 |:--|:--|:-:|:-:|
@@ -16,6 +14,12 @@ Hago y mantengo las apps nativas y el backend, desde que alguien compra su bolet
 | **Scanner** | Validar boletos en la puerta | | ● |
 
 Las de iOS están en Swift y SwiftUI; las de Android, en Kotlin y Jetpack Compose. El backend está en **Go**, y valida cada boleto de forma atómica con Valkey para que no entre dos veces.
+
+## Yudoli
+
+<a href="https://yudoli.com"><img src="docs/media/yudoli.png" alt="Yudoli. Sella. Vuelve. Repite. Un sello redondo con la «y» de Yudoli, en blanco sobre índigo" width="100%"></a>
+
+**[Yudoli](https://yudoli.com)** es el sistema para negocios pequeños: un agente de compras con IA que dice qué falta y prepara el pedido, inventario, tarjeta de lealtad en el celular y página web. El servidor está en **Rust** y el panel, en React.
 
 ## Herramientas que hago
 
