@@ -1,4 +1,4 @@
-# Javier Flores
+<img src="docs/media/portada.png" alt="Javier Flores. Boletos, apps y terminales. El faro de Mazatlán sobre su cerro, grabado en hueso sobre negro" width="100%">
 
 Lidero ingeniería en **Lizos Music** y construyo la plataforma de **[Seatix](https://seatix.com)**, venta de boletos para eventos en vivo en México. En mis ratos hago herramientas para la terminal y el escritorio.
 
@@ -19,9 +19,25 @@ Las de iOS están en Swift y SwiftUI; las de Android, en Kotlin y Jetpack Compos
 
 ## Herramientas que hago
 
-- **Tsuba** 鍔 · Una terminal para trabajar con agentes, en Rust, para Linux y macOS. <sub>Privado</sub>
-- **Raccoon** · Una terminal para Mac, en Swift. Pariente lejana de Tsuba, con más funciones. <sub>Privado</sub>
-- **Kandy** · Una barra de estado para Mac con el estilo de los escritorios de Linux, en Rust y Swift. <sub>Privado</sub>
+<table>
+<tr>
+<td width="33%" valign="top">
+<img src="docs/media/tsuba.png" alt="Tsuba: un samurái con casco de cuernos" width="100%">
+<br><b>Tsuba 鍔</b> <sub>Privado</sub><br>
+Una terminal para trabajar con agentes sin perderlos de vista.
+</td>
+<td width="33%" valign="top">
+<img src="docs/media/raccoon.png" alt="Raccoon: la cara de un mapache" width="100%">
+<br><b>Raccoon</b> <sub>Privado</sub><br>
+Una terminal para Mac. Pariente lejana de Tsuba, con más funciones.
+</td>
+<td width="33%" valign="top">
+<img src="docs/media/kandy.png" alt="Kandy: un dulce que cuelga de una barra de estado" width="100%">
+<br><b>Kandy</b> <sub>Privado</sub><br>
+Una barra de estado para Mac, al estilo de los escritorios de Linux.
+</td>
+</tr>
+</table>
 
 ## Código abierto
 
